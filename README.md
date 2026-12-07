@@ -1,2 +1,1 @@
-# Fruit
-Fruits
+A novel project which can detect fruits (namely apple , banana and orange) even with severe degradation applied on the images to mimic an old/regularely used smartphone camera as well as give a number to the ripeness between 0 to 1 where 0 is rotten and 1 is fresh. It can also detect multiple fruits from a single image using YOLO model.
